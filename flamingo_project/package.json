@@ -1,0 +1,13 @@
+{
+  "name": "flamingo-ice-cream",
+  "version": "1.0.0",
+  "description": "Flamingo Ice Cream - موقع فلامنقو آيسكريم",
+  "scripts": {
+    "dev": "serve public",
+    "build": "echo 'Static site - no build needed'",
+    "start": "serve public"
+  },
+  "dependencies": {
+    "serve": "^14.2.0"
+  }
+}
